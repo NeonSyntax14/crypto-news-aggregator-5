@@ -3694,14 +3694,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@linear/sdk@npm:^13.0.0":
-  version: 13.0.0
-  resolution: "@linear/sdk@npm:13.0.0"
+"@linear/sdk@npm:^56.0.0":
+  version: 56.0.0
+  resolution: "@linear/sdk@npm:56.0.0"
   dependencies:
     "@graphql-typed-document-node/core": ^3.1.0
     graphql: ^15.4.0
     isomorphic-unfetch: ^3.1.0
-  checksum: 3964991fd94fd6b048f54f1ab1ef06c90595d2e2d33d60a34a0422af54d7c7e2a9f6e526f442d7cd838d06f400e689b2d5251b170463051642ec34042bf0f1ca
+  checksum: 71c458cb5e0503d17232d733d585e3582bc880f86dc8e3c4af9cd57a8e046b31fcfda56989e4462aae5bac20e085cdfa5b34ba4a5cb02ad562b6a9051720aa4c
   languageName: node
   linkType: hard
 
@@ -5228,7 +5228,7 @@ __metadata:
     "@babel/plugin-transform-modules-commonjs": ^7.19.6
     "@babel/preset-env": ^7.19.4
     "@babel/preset-typescript": ^7.18.6
-    "@linear/sdk": ^13.0.0
+    "@linear/sdk": ^56.0.0
     "@opensdks/runtime": 0.0.16
     "@opensdks/sdk-venice": 0.0.14
     "@prisma/client": ^4.16.0
